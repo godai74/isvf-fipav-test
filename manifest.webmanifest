@@ -1,1 +1,26 @@
-{"name": "ISVF Match Center", "short_name": "ISVF Volley", "start_url": "./", "display": "standalone", "theme_color": "#092b45", "background_color": "#edf3f8", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
+{
+  "id": "/",
+  "name": "ISVF Match Center",
+  "short_name": "ISVF Volley",
+  "description": "Calendario, risultati, classifica e palestre Under 17 Maschile Elite Girone A",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#edf3f8",
+  "theme_color": "#092b45",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
