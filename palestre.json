@@ -1,0 +1,82 @@
+[
+  {
+    "id": "panzani",
+    "nome": "Pallone N. Panzani",
+    "indirizzo": "Via Firenze, Ladispoli",
+    "lat": 41.953094,
+    "lon": 12.0725944,
+    "logo": "https://app.fipavonline.it/img/loghi_societa/120600115/logo.jpg?v=1537255910",
+    "ricerca": "PANZANI",
+    "googleMapsUrl": ""
+  },
+  {
+    "id": "domizia",
+    "nome": "Palestra IIS Domizia Lucilla",
+    "indirizzo": "Via Cesare Lombroso 33, Roma",
+    "lat": 41.9397637,
+    "lon": 12.4202138,
+    "logo": "https://app.fipavonline.it/img/loghi_societa/120600699/logo.png?v=1564658128",
+    "ricerca": "DOMIZIA LUCILLA",
+    "googleMapsUrl": ""
+  },
+  {
+    "id": "baffi",
+    "nome": "Palestra ITC Paolo Baffi",
+    "indirizzo": "Via Gennaro Maffettone, Fiumicino",
+    "lat": 41.7607758,
+    "lon": 12.2366389,
+    "logo": "https://app.fipavonline.it/img/loghi_societa/120600795/logo.jpg?v=1669807855",
+    "ricerca": "PAOLO BAFFI",
+    "googleMapsUrl": ""
+  },
+  {
+    "id": "cervi",
+    "nome": "I.C. Fratelli Cervi",
+    "indirizzo": "Via di Casetta Mattei 279, Roma",
+    "lat": 41.8611,
+    "lon": 12.41981,
+    "logo": "https://app.fipavonline.it/img/loghi_societa/120600521/logo.png?v=1789398026",
+    "ricerca": "FRATELLI CERVI",
+    "googleMapsUrl": ""
+  },
+  {
+    "id": "papareschi",
+    "nome": "IIS Via dei Papareschi",
+    "indirizzo": "Via delle Vigne 209, Roma",
+    "lat": 41.8470279,
+    "lon": 12.419958,
+    "logo": "https://app.fipavonline.it/img/loghi_societa/120600521/logo.png?v=1789398026",
+    "ricerca": "PAPARESCHI",
+    "googleMapsUrl": ""
+  },
+  {
+    "id": "fonte",
+    "nome": "S.M.S. Fonte Laurentina",
+    "indirizzo": "Via Bruno de Finetti 170A, Roma",
+    "lat": 41.7916587,
+    "lon": 12.4832941,
+    "logo": "https://app.fipavonline.it/img/loghi_societa/120600869/logo.png?v=1765315765",
+    "ricerca": "FONTE LAURENTINA",
+    "googleMapsUrl": ""
+  },
+  {
+    "id": "marta",
+    "nome": "I.C. Marta Russo",
+    "indirizzo": "Via Federico Alessandrini 21, Roma",
+    "lat": 41.7662435,
+    "lon": 12.4721137,
+    "logo": "https://app.fipavonline.it/img/loghi_societa/120600869/logo.png?v=1765315765",
+    "ricerca": "MARTA RUSSO",
+    "googleMapsUrl": ""
+  },
+  {
+    "id": "beatrice",
+    "nome": "Pallone S.E. S. Beatrice",
+    "indirizzo": "Via Adeodato Ressi 50, Roma",
+    "lat": 41.8449615,
+    "lon": 12.4264422,
+    "logo": "https://app.fipavonline.it/img/loghi_societa/120600521/logo.png?v=1789398026",
+    "ricerca": "S. BEATRICE",
+    "googleMapsUrl": ""
+  }
+]
